@@ -1,0 +1,26 @@
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+
+# Local data and student files
+data/courses/
+data/exercises/
+data/vector_store.pkl
+
+# Development files
+.agents/
+.vscode/
+
+# Temporary files
+*.log
+.DS_Store
